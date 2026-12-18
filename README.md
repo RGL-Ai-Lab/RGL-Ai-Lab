@@ -47,6 +47,12 @@ Six standalone projects extracted from the lab, each with English and Polish doc
 
 Early releases are intentionally small and conservative. Read each project's validation notes before deploying it. The private RGL infrastructure and personal data are not included.
 
+## RGL Intelligence & resilience
+
+<a href="https://github.com/RGL-Ai-Lab/RGL-Guardian"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Guardian/main/docs/banner.svg" alt="RGL Guardian"></a>
+
+**[Guardian](https://github.com/RGL-Ai-Lab/RGL-Guardian)** · v0.1.0 — Offline correlation of heartbeat, transport and integrity evidence. Read-only diagnostics; missing telemetry is not proof of failure.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
