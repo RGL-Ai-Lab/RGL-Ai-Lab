@@ -53,6 +53,10 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[Guardian](https://github.com/RGL-Ai-Lab/RGL-Guardian)** · v0.1.0 — Offline correlation of heartbeat, transport and integrity evidence. Read-only diagnostics; missing telemetry is not proof of failure.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Self-Improvement"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Self-Improvement/main/docs/banner.svg" alt="RGL Self-Improvement"></a>
+
+**[Self-Improvement](https://github.com/RGL-Ai-Lab/RGL-Self-Improvement)** · v0.1.0 — Offline evidence-bound decision calibration, with explicit pending and overdue outcomes. No automated actions or model calls.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
