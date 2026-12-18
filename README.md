@@ -61,6 +61,10 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[AI Router](https://github.com/RGL-Ai-Lab/RGL-AI-Router)** · v0.1.0 — Offline local-first routing policy with evidence-based ranking and budget planning. Does not execute provider calls.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-GPU-Scheduler"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-GPU-Scheduler/main/docs/banner.svg" alt="RGL GPU Scheduler"></a>
+
+**[GPU Scheduler](https://github.com/RGL-Ai-Lab/RGL-GPU-Scheduler)** · v0.1.0 — Standalone GPU queue selection policy with FIFO aging and bounded model affinity. Decision only, no GPU reservation.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
