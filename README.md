@@ -57,6 +57,10 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[Self-Improvement](https://github.com/RGL-Ai-Lab/RGL-Self-Improvement)** · v0.1.0 — Offline evidence-bound decision calibration, with explicit pending and overdue outcomes. No automated actions or model calls.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-AI-Router"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-AI-Router/main/docs/banner.svg" alt="RGL AI Router"></a>
+
+**[AI Router](https://github.com/RGL-Ai-Lab/RGL-AI-Router)** · v0.1.0 — Offline local-first routing policy with evidence-based ranking and budget planning. Does not execute provider calls.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
