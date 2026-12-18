@@ -35,6 +35,18 @@ Windows-style macOS window controls with normal last-window quit requests and ma
 
 Both first-generation builds target Apple Silicon and are distributed under MIT. See each project's documentation for limitations and installation requirements.
 
+## More from RGL Open Source
+
+Six standalone projects extracted from the lab, each with English and Polish documentation, MIT licensing, tests and a clear statement of its limitations.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-WAN-Doctor"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-WAN-Doctor/main/docs/banner.svg" alt="RGL WAN Doctor"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-WAN-Doctor">WAN Doctor</a></strong> · v0.1.0<br>Diagnose local router, modem hop, external TCP and DNS without changing your network.</td><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-Camera-Enhancer"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Camera-Enhancer/main/docs/banner.svg" alt="RGL Camera Enhancer"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-Camera-Enhancer">Camera Enhancer</a></strong> · v0.1.0<br>Native Swift / Metal camera preview with six image controls. Preview-only alpha.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-Navigation-Engine"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Navigation-Engine/main/docs/banner.svg" alt="RGL Navigation Engine"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-Navigation-Engine">Navigation Engine</a></strong> · v0.1.0<br>Lightweight web navigation: isolated views, swipe back and native fallback.</td><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-Backup-Inspector"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Backup-Inspector/main/docs/banner.svg" alt="RGL Backup Inspector"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-Backup-Inspector">Backup Inspector</a></strong> · v0.1.0<br>Correlate Restic snapshot metadata with systemd execution evidence.</td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-Media-Organizer"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Media-Organizer/main/docs/banner.svg" alt="RGL Media Organizer"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-Media-Organizer">Media Organizer</a></strong> · v0.1.0<br>Plan and verify media-library copies without deleting the originals.</td><td width="50%" valign="top"><a href="https://github.com/RGL-Ai-Lab/RGL-Task-Watch"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Task-Watch/main/docs/banner.svg" alt="RGL Task Watch"></a><br><strong><a href="https://github.com/RGL-Ai-Lab/RGL-Task-Watch">Task Watch</a></strong> · v0.1.0<br>Local systemd execution and restart monitoring with deduplicated events.</td></tr>
+</table>
+
+Early releases are intentionally small and conservative. Read each project's validation notes before deploying it. The private RGL infrastructure and personal data are not included.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
@@ -43,7 +55,7 @@ Both first-generation builds target Apple Silicon and are distributed under MIT.
 
 Nazywam się Michał Marusza. Tworzę RGL Retro Gaming Lab oraz RGL AI Lab. Zajmuję się klasycznym sprzętem komputerowym, retro gamingiem, modyfikacjami, testami i tworzeniem praktycznych narzędzi. Łączę pasję do starszych technologii z możliwościami współczesnej inżynierii oraz AI.
 
-Udostępniam projekty, które sam wykorzystuję i które mogą być przydatne innym. Dokumentacja naszych narzędzi jest dostępna po polsku i angielsku.
+Udostępniam rozwiązania wywodzące się z narzędzi używanych w naszym labie. Publiczne wersje są wydzielone i testowane niezależnie. Dokumentacja naszych narzędzi jest dostępna po polsku i angielsku.
 
 ## Support the lab
 
