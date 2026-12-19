@@ -26,7 +26,7 @@ Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną kons
 
 ## RGL HDD Optimizer PS3 — experimental / eksperymentalny
 
-**[RGL HDD Optimizer PS3 0.1.0](./RGL-HDD-Optimizer-PS3/README.md)** — internal SATA HDD SMART and APM utility, guarded APM 254 request and restore. PKG build and installation verified; physical ATA setting changes remain untested. Source only, no game data.
+**[RGL HDD Optimizer PS3 0.1.0](./RGL-HDD-Optimizer-PS3/README.md)** — internal SATA HDD SMART and APM utility, guarded APM 254 request and restore. PKG build and installation verified, but physical launch failed (black screen/freeze); do not run v0.1.0. No ATA change performed. Source only, no game data.
 
 [English](./RGL-HDD-Optimizer-PS3/README.md) · [Polski](./RGL-HDD-Optimizer-PS3/README.pl.md) · [Validation / Weryfikacja](./RGL-HDD-Optimizer-PS3/VALIDATION.md)
 
