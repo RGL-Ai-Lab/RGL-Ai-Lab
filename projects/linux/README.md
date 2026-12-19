@@ -74,6 +74,10 @@ These tools use Python or modern browser technologies rather than Linux-specific
 
 **[RGL Creator Dashboard](https://github.com/RGL-Ai-Lab/RGL-Creator-Dashboard)** — Offline HTML report for creator statistics with explicit source, scope and missing values.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Home-Dashboard"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Home-Dashboard/main/docs/banner.svg" alt="RGL Home Dashboard"></a>
+
+**[RGL Home Dashboard](https://github.com/RGL-Ai-Lab/RGL-Home-Dashboard)** — Offline responsive viewer for exported Home Assistant states; read-only.
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
