@@ -78,6 +78,10 @@ These tools use Python or modern browser technologies rather than Linux-specific
 
 **[RGL Home Dashboard](https://github.com/RGL-Ai-Lab/RGL-Home-Dashboard)** — Offline responsive viewer for exported Home Assistant states; read-only.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Retro-Player"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Retro-Player/main/docs/banner.svg" alt="RGL Retro Player"></a>
+
+**[RGL Retro Player](https://github.com/RGL-Ai-Lab/RGL-Retro-Player)** — Original offline browser audio player with local playlist and session preferences.
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
