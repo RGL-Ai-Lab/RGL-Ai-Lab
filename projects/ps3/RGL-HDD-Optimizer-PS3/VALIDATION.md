@@ -9,3 +9,7 @@
 - EBOOT.BIN SHA-256: e4632c935b37fff84761a78cd8e1babeadfb4b00c27024c7cbcce75cd43da03a.
 
 PL: Kompilacja, pakowanie i instalacja z odczytem zwrotnym potwierdzone. Pierwsze uruchomienie, odczyt na żywo, zmiana APM, przywracanie i trwałość ustawienia niezweryfikowane. Publiczny projekt zawiera źródła i instrukcje, nie jest rekomendowany jako gotowy, zweryfikowany sprzętowo pakiet. Bez gwarancji zgodności i bez automatycznych prób.
+
+## Physical trial — 19 December 2026
+
+**PHYSICAL_LAUNCH_FAIL.** Operator reported black screen and console freeze. FTP readback after recovery: optimizer.log contains `START display initialization` then `BEGIN RGL HDD Optimizer 0.1.0`; neither pending.lock nor original.bin exists. No ATA call was reached by this path. Exact failing operation is not yet isolated (first dialog/UI is suspected). Do not rerun v0.1.0. No APM change or restoration is qualified.
