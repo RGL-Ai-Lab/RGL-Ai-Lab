@@ -24,6 +24,12 @@ Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną kons
 
 [English guide](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/README.md) · [Polski poradnik](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/README.pl.md) · [Validation / Weryfikacja](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/VALIDATION.md)
 
+## RGL HDD Optimizer PS3 — experimental / eksperymentalny
+
+**[RGL HDD Optimizer PS3 0.1.0](./RGL-HDD-Optimizer-PS3/README.md)** — internal SATA HDD SMART and APM utility, guarded APM 254 request and restore. PKG build and installation verified; physical ATA setting changes remain untested. Source only, no game data.
+
+[English](./RGL-HDD-Optimizer-PS3/README.md) · [Polski](./RGL-HDD-Optimizer-PS3/README.pl.md) · [Validation / Weryfikacja](./RGL-HDD-Optimizer-PS3/VALIDATION.md)
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)

@@ -1,0 +1,8 @@
+build/
+*.pkg
+*.elf
+*.log
+*.bin
+pending.lock
+upstream/
+
