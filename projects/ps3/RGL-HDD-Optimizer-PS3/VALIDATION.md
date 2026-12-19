@@ -17,3 +17,7 @@ PL: Kompilacja, pakowanie i instalacja z odczytem zwrotnym potwierdzone. Pierwsz
 ## 0.1.1 and 0.1.2 — 19 December 2026
 
 0.1.1 PHYSICAL_READ_PASS (UI, IDENTIFY, SMART, exit). 0.1.2 build and installed exact readback PASS; APM change, restoration and persistence NOT TESTED. See [0.1.2 candidate](candidate-0.1.2/README.md).
+
+## 0.1.2 physical APM trial — 19 December 2026
+
+PHYSICAL_APM_SET_PASS on HGST HTS721010A9E630: 128 → 254, command rc/status zero, verified fresh IDENTIFY, saved original 128, normal exit and XMB confirmed. Restoration, reboot persistence, and long-term effect remain NOT TESTED. Historical read-only and failed-launch results are preserved above.
