@@ -70,6 +70,10 @@ These tools use Python or modern browser technologies rather than Linux-specific
 
 **[RGL AI Photo Sort](https://github.com/RGL-Ai-Lab/RGL-AI-Photo-Sort)** — Offline consensus gate for structured electronics photo classification responses; no image inference or file operations.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Creator-Dashboard"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Creator-Dashboard/main/docs/banner.svg" alt="RGL Creator Dashboard"></a>
+
+**[RGL Creator Dashboard](https://github.com/RGL-Ai-Lab/RGL-Creator-Dashboard)** — Offline HTML report for creator statistics with explicit source, scope and missing values.
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
