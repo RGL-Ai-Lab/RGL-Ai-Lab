@@ -62,6 +62,10 @@ These tools use Python or modern browser technologies rather than Linux-specific
 
 **[RGL Live Studio](https://github.com/RGL-Ai-Lab/RGL-Live-Studio)** — OBS browser-source scenes; actual OBS rendering not yet qualified.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Power-Manager"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Power-Manager/main/docs/banner.svg" alt="RGL Power Manager"></a>
+
+**[RGL Power Manager](https://github.com/RGL-Ai-Lab/RGL-Power-Manager)** — Advisory suspend-readiness policy; does not suspend systems or qualify wake-on-LAN.
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
