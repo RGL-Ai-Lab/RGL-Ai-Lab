@@ -18,6 +18,12 @@ Experimental; no public build or original game assets are distributed here. This
 
 Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną konsolę. Kod portu pozostaje prywatny; kolejne aktualności będą publikowane w tym katalogu.
 
+## PS3 Router NET Server — guide / poradnik
+
+**[PS3 Router NET Server](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide)** — stream your own PS3 ISO backups from a USB drive connected directly to an ASUS TUF-BE3600 router, using ps3netsrv and webMAN MOD. Stock ASUSWRT, NTFS, pinned upstream binary, setup scripts and troubleshooting. No firmware flashing. Native boot autostart is not verified.
+
+[English guide](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/README.md) · [Polski poradnik](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/README.pl.md) · [Validation / Weryfikacja](https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide/blob/main/VALIDATION.md)
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
