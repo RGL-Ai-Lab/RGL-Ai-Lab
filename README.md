@@ -73,6 +73,12 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[AI Benchmark](https://github.com/RGL-Ai-Lab/RGL-AI-Benchmark)** · v0.1.0 — Offline fixed-answer evaluation with model identity and latency checks.
 
+## RGL Creative Tools
+
+<a href="https://github.com/RGL-Ai-Lab/RGL-Live-Studio"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Live-Studio/main/docs/banner.svg" alt="RGL Live Studio"></a>
+
+**[Live Studio](https://github.com/RGL-Ai-Lab/RGL-Live-Studio)** · v0.1.0 — Standalone OBS Browser Source scene kit with start, break and end overlays. No stream control or external services; physical OBS rendering remains to be tested.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
