@@ -22,6 +22,12 @@ Native Apple Silicon utilities and macOS-focused tools. / Natywne narzędzia App
 
 [Browse portable Python and web utilities](../linux/README.md#cross-platform-ai-media-and-web-tools). Their inclusion does not imply a native macOS build or platform qualification.
 
+## macOS-focused utilities
+
+<a href="https://github.com/RGL-Ai-Lab/RGL-Time-Machine-Network"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Time-Machine-Network/main/docs/banner.svg" alt="RGL Time Machine Network"></a>
+
+**[RGL Time Machine Network](https://github.com/RGL-Ai-Lab/RGL-Time-Machine-Network)** — Read-only network destination validation; physical macOS integration testing remains outstanding.
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
