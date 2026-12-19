@@ -21,3 +21,7 @@ PL: Kompilacja, pakowanie i instalacja z odczytem zwrotnym potwierdzone. Pierwsz
 ## 0.1.2 physical APM trial — 19 December 2026
 
 PHYSICAL_APM_SET_PASS on HGST HTS721010A9E630: 128 → 254, command rc/status zero, verified fresh IDENTIFY, saved original 128, normal exit and XMB confirmed. Restoration, reboot persistence, and long-term effect remain NOT TESTED. Historical read-only and failed-launch results are preserved above.
+
+## Reboot persistence and 0.1.3 visual update
+
+Fresh post-restart IDENTIFY returned APM 128. PHYSICAL_APM_SET_PASS remains valid; PERSISTENCE_FAIL on this setup. 0.1.3 build and installed readback PASS, new UI not yet tested on hardware. Original profile and historical log preserved. See [0.1.3](candidate-0.1.3/README.md).
