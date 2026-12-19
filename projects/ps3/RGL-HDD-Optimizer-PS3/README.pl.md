@@ -1,5 +1,7 @@
 # RGL HDD Optimizer PS3 — instrukcja
 
+> **Ostrzeżenie sprzętowe (19.12.2026):** v0.1.0 wyświetliła czarny ekran i zawiesiła konsolę przy pierwszej próbie. Log doszedł do `BEGIN`, bez znacznika operacji ATA. Nie uruchamiaj tej wersji na sprzęcie. Próba nie zmieniła APM. To archiwum kodu, nie zalecane wydanie.
+
 **Eksperymentalna wersja 0.1.0. Zmiana APM na fizycznej konsoli nie została jeszcze zakwalifikowana.** [English](README.md).
 
 ## Zasada działania
