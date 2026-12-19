@@ -27,3 +27,9 @@ Use PSL1GHT and a sibling checkout named ps3gfx at commit 047e850cff3ef438a20e95
 ## Validation / kwalifikacja
 
 0.1.1 PHYSICAL_READ_PASS: UI, IDENTIFY, SMART, exit confirmed by operator and durable log. 0.1.2 PPU build, PKG, FTP transfer and exact installed EBOOT/PARAM/license readback PASS. 0.1.2 launch, SET FEATURES, restoration and persistence NOT TESTED. No claim of changed APM. PKG SHA256 6c09256cbc24c2bb4be8785afb533be236b9b11510100a7c7393b95e5bf1a257. Source only; no public binary until qualification.
+
+## Physical APM pilot result — 19 December 2026
+
+**PHYSICAL_APM_SET_PASS** on HGST HTS721010A9E630. Operator completed the operation without problems. FTP readback of durable optimizer.log confirmed APM 128 before the command, SET FEATURES rc=0x00000000 status=0x0, fresh IDENTIFY `VERIFIED APM=254`, and `EXIT complete`. Original profile readback confirmed APM 128 saved, with no pending lock listed. Console returned to XMB. Restoration, persistence across power cycles and long-term load/unload reduction remain untested. This result is limited to the tested hardware; other configurations are not qualified.
+
+PL: Zmiana APM 128 → 254 potwierdzona na fizycznej PS3. Zapis pierwotnej wartości 128 i powrót do XMB potwierdzone. Przywracanie ustawienia, trwałość po restarcie i rzeczywisty spadek liczby parkowań wymagają dalszej kwalifikacji.
