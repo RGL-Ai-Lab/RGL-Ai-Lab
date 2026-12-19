@@ -79,6 +79,12 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[Live Studio](https://github.com/RGL-Ai-Lab/RGL-Live-Studio)** · v0.1.0 — Standalone OBS Browser Source scene kit with start, break and end overlays. No stream control or external services; physical OBS rendering remains to be tested.
 
+## Development log — Gothic II on PS3
+
+<a href="https://github.com/RGL-Ai-Lab/RGL-Ai-Lab/blob/main/devlog/gothic-ii-ps3/2026-12-19/README.md"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Ai-Lab/main/devlog/gothic-ii-ps3/2026-12-19/tower.jpg" alt="Gothic II on PS3 — real RPCS3 development screenshot"></a>
+
+**[Gothic II on PlayStation 3 — Development update #1](https://github.com/RGL-Ai-Lab/RGL-Ai-Lab/blob/main/devlog/gothic-ii-ps3/2026-12-19/README.md)** · 19 December 2026 — Real RPCS3 screenshots, PS3 build and runtime milestones, memory-management work and the road to physical hardware testing. English / Polish. Experimental, no public build yet.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
