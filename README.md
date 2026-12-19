@@ -69,6 +69,10 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[Memory Engine](https://github.com/RGL-Ai-Lab/RGL-Memory-Engine)** · v0.1.0 — Offline structured fact resolution with evidence hashes, explicit corrections and uncertainty. Not the full production retrieval engine.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-AI-Benchmark"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-AI-Benchmark/main/docs/banner.svg" alt="RGL AI Benchmark"></a>
+
+**[AI Benchmark](https://github.com/RGL-Ai-Lab/RGL-AI-Benchmark)** · v0.1.0 — Offline fixed-answer evaluation with model identity and latency checks.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
