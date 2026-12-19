@@ -13,3 +13,7 @@ PL: Kompilacja, pakowanie i instalacja z odczytem zwrotnym potwierdzone. Pierwsz
 ## Physical trial — 19 December 2026
 
 **PHYSICAL_LAUNCH_FAIL.** Operator reported black screen and console freeze. FTP readback after recovery: optimizer.log contains `START display initialization` then `BEGIN RGL HDD Optimizer 0.1.0`; neither pending.lock nor original.bin exists. No ATA call was reached by this path. Exact failing operation is not yet isolated (first dialog/UI is suspected). Do not rerun v0.1.0. No APM change or restoration is qualified.
+
+## 0.1.1 and 0.1.2 — 19 December 2026
+
+0.1.1 PHYSICAL_READ_PASS (UI, IDENTIFY, SMART, exit). 0.1.2 build and installed exact readback PASS; APM change, restoration and persistence NOT TESTED. See [0.1.2 candidate](candidate-0.1.2/README.md).
