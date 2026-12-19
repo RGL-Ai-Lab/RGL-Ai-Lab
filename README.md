@@ -65,6 +65,10 @@ Early releases are intentionally small and conservative. Read each project's val
 
 **[GPU Scheduler](https://github.com/RGL-Ai-Lab/RGL-GPU-Scheduler)** · v0.1.0 — Standalone GPU queue selection policy with FIFO aging and bounded model affinity. Decision only, no GPU reservation.
 
+<a href="https://github.com/RGL-Ai-Lab/RGL-Memory-Engine"><img width="100%" src="https://raw.githubusercontent.com/RGL-Ai-Lab/RGL-Memory-Engine/main/docs/banner.svg" alt="RGL Memory Engine"></a>
+
+**[Memory Engine](https://github.com/RGL-Ai-Lab/RGL-Memory-Engine)** · v0.1.0 — Offline structured fact resolution with evidence hashes, explicit corrections and uncertainty. Not the full production retrieval engine.
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
