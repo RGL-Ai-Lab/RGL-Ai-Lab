@@ -21,7 +21,7 @@
   <a href="projects/macos/README.md"><img src="https://img.shields.io/badge/macOS-Project-555D6B?style=for-the-badge&logo=apple&logoColor=white" alt="macOS Project"></a>
 </p>
 
-[Home](README.md) · [PS3 Project](projects/ps3/README.md) · [Linux Project](projects/linux/README.md) · [macOS Project](projects/macos/README.md)
+[Home](README.md) · [PS3 Project](projects/ps3/README.md) · [Linux Project](projects/linux/README.md) · [macOS Project](projects/macos/README.md) · [iOS Project](projects/ios/README.md)
 
 ## About me
 
