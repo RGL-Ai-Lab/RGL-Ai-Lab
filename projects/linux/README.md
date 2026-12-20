@@ -128,3 +128,8 @@ Standalone EasyEffects preset generator, experimental preview. Offline generatio
 ### [RGL Music Engine](https://github.com/RGL-Ai-Lab/RGL-Music-Engine)
 
 Standalone music catalog and sequential FFplay CLI, experimental preview.
+
+
+### [RGL Recovery Kit](https://github.com/RGL-Ai-Lab/RGL-Recovery-Kit)
+
+Configuration backup and staged recovery for Linux and macOS; Linux isolated round-trip tested, macOS validation pending.
