@@ -123,3 +123,8 @@ Creative Pebble Nova BLE RGB control with Qt6 panel; hardware GUI validation pen
 ### [RGL Acoustic Engine](https://github.com/RGL-Ai-Lab/RGL-Acoustic-Engine)
 
 Standalone EasyEffects preset generator, experimental preview. Offline generation tested; standalone audio integration pending.
+
+
+### [RGL Music Engine](https://github.com/RGL-Ai-Lab/RGL-Music-Engine)
+
+Standalone music catalog and sequential FFplay CLI, experimental preview.
