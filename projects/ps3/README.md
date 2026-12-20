@@ -30,6 +30,11 @@ Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną kons
 
 [English](./RGL-HDD-Optimizer-PS3/README.md) · [Polski](./RGL-HDD-Optimizer-PS3/README.pl.md) · [Validation / Weryfikacja](./RGL-HDD-Optimizer-PS3/VALIDATION.md)
 
+## RGL Overlay for PS3 — hardware-tested beta
+
+**[RGL Overlay 0.9.5](./RGL-Overlay-PS3/README.md)** — native performance overlay, tested on two physical consoles. Compact 80% and Standard 100%, live clocks and temperatures, PAF-based FPS estimates, L3+R3. Beta preview; public PKG downloads and source pending license clearance.
+
+
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
