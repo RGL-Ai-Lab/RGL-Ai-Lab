@@ -1,5 +1,7 @@
 # RGL HDD Optimizer PS3
 
+> **New hardware-qualified 0.1.4 Auto (20 Dec 2026):** [Download both tested PKGs, setup and validation](release-0.1.4/README.md). Two controlled hardware restarts restored APM 254 autonomously. Initial opt-in setup required; only the documented HDD/CFW configuration is qualified. The notes below describe the historical 0.1.0 archive, not the current release.
+
 > **Hardware warning (19 December 2026):** v0.1.0 produced a black screen and console freeze during its first physical launch. The journal reached `BEGIN` but no ATA operation marker was created. Do not run this revision on hardware. No APM change was performed by this attempt. This is a source archive, not a recommended release.
 
 **Experimental v0.1.0 — physical SET FEATURES qualification pending.** A standalone homebrew utility for an internal SATA HDD on a PS3 capable of running homebrew. [Polski](README.pl.md).

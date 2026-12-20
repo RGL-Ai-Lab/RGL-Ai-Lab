@@ -1,5 +1,7 @@
 # RGL HDD Optimizer PS3 — instrukcja
 
+> **Nowa wersja 0.1.4 Auto (20.12.2026):** [Pobierz sprawdzone PKG i instrukcję](release-0.1.4/README.pl.md). Dwa kontrolowane restarty sprzętowe potwierdziły autonomiczne przywrócenie APM 254. Wymagana jednorazowa konfiguracja; zakres zgodności ograniczony do przetestowanego HDD i CFW. Dalszy opis dotyczy historycznej wersji 0.1.0.
+
 > **Ostrzeżenie sprzętowe (19.12.2026):** v0.1.0 wyświetliła czarny ekran i zawiesiła konsolę przy pierwszej próbie. Log doszedł do `BEGIN`, bez znacznika operacji ATA. Nie uruchamiaj tej wersji na sprzęcie. Próba nie zmieniła APM. To archiwum kodu, nie zalecane wydanie.
 
 **Eksperymentalna wersja 0.1.0. Zmiana APM na fizycznej konsoli nie została jeszcze zakwalifikowana.** [English](README.md).
