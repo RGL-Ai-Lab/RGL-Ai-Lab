@@ -118,3 +118,8 @@ These tools use Python or modern browser technologies rather than Linux-specific
 ### [pebble-nova-linux](https://github.com/RGL-Ai-Lab/pebble-nova-linux)
 
 Creative Pebble Nova BLE RGB control with Qt6 panel; hardware GUI validation pending.
+
+
+### [RGL Acoustic Engine](https://github.com/RGL-Ai-Lab/RGL-Acoustic-Engine)
+
+Standalone EasyEffects preset generator, experimental preview. Offline generation tested; standalone audio integration pending.
