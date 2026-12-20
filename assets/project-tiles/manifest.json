@@ -1,0 +1,182 @@
+[
+  {
+    "name": "RGL WAN Doctor",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-wan-doctor.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-WAN-Doctor"
+  },
+  {
+    "name": "RGL Backup Inspector",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-backup-inspector.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Backup-Inspector"
+  },
+  {
+    "name": "RGL Task Watch",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-task-watch.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Task-Watch"
+  },
+  {
+    "name": "RGL Guardian",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-guardian.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Guardian"
+  },
+  {
+    "name": "RGL Self-Improvement",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-self-improvement.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Self-Improvement"
+  },
+  {
+    "name": "RGL AI Router",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-ai-router.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-AI-Router"
+  },
+  {
+    "name": "RGL GPU Scheduler",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-gpu-scheduler.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-GPU-Scheduler"
+  },
+  {
+    "name": "RGL Memory Engine",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-memory-engine.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Memory-Engine"
+  },
+  {
+    "name": "RGL AI Benchmark",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-ai-benchmark.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-AI-Benchmark"
+  },
+  {
+    "name": "RGL Dev Factory",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-dev-factory.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Dev-Factory"
+  },
+  {
+    "name": "RGL Media Organizer",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-media-organizer.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Media-Organizer"
+  },
+  {
+    "name": "RGL Navigation Engine",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-navigation-engine.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Navigation-Engine"
+  },
+  {
+    "name": "RGL Live Studio",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-live-studio.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Live-Studio"
+  },
+  {
+    "name": "RGL Power Manager",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-power-manager.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Power-Manager"
+  },
+  {
+    "name": "RGL AI Photo Sort",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-ai-photo-sort.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-AI-Photo-Sort"
+  },
+  {
+    "name": "RGL Creator Dashboard",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-creator-dashboard.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Creator-Dashboard"
+  },
+  {
+    "name": "RGL Home Dashboard",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-home-dashboard.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Home-Dashboard"
+  },
+  {
+    "name": "RGL Retro Player",
+    "category": "linux",
+    "asset": "assets/project-tiles/rgl-retro-player.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Retro-Player"
+  },
+  {
+    "name": "RGL System Monitor",
+    "category": "macos",
+    "asset": "assets/project-tiles/rgl-system-monitor.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/-RGL-System-Monitor"
+  },
+  {
+    "name": "RGL Window Manager",
+    "category": "macos",
+    "asset": "assets/project-tiles/rgl-window-manager.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/-RGL-Window-Manager"
+  },
+  {
+    "name": "RGL Camera Enhancer",
+    "category": "macos",
+    "asset": "assets/project-tiles/rgl-camera-enhancer.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Camera-Enhancer"
+  },
+  {
+    "name": "RGL Time Machine Network",
+    "category": "macos",
+    "asset": "assets/project-tiles/rgl-time-machine-network.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Time-Machine-Network"
+  },
+  {
+    "name": "RGL Explorer Compact",
+    "category": "macos",
+    "asset": "assets/project-tiles/rgl-explorer-compact.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact"
+  },
+  {
+    "name": "Gothic II on PS3",
+    "category": "ps3",
+    "asset": "assets/project-tiles/gothic-ii-on-ps3.jpg",
+    "target": "../../devlog/gothic-ii-ps3/2026-12-19/README.md"
+  },
+  {
+    "name": "PS3 Router NET Server",
+    "category": "ps3",
+    "asset": "assets/project-tiles/ps3-router-net-server.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/ps3-router-netsrv-guide"
+  },
+  {
+    "name": "RGL HDD Optimizer PS3",
+    "category": "ps3",
+    "asset": "assets/project-tiles/rgl-hdd-optimizer-ps3.jpg",
+    "target": "./RGL-HDD-Optimizer-PS3/release-0.1.4/README.md"
+  },
+  {
+    "name": "RGL Overlay for PS3",
+    "category": "ps3",
+    "asset": "assets/project-tiles/rgl-overlay-for-ps3.jpg",
+    "target": "https://github.com/RGL-Ai-Lab/RGL-Overlay-PS3"
+  },
+  {
+    "name": "PS3 Project",
+    "category": "ps3",
+    "asset": "assets/project-tiles/ps3-project.jpg",
+    "target": "projects/ps3/README.md"
+  },
+  {
+    "name": "Linux Project",
+    "category": "linux",
+    "asset": "assets/project-tiles/linux-project.jpg",
+    "target": "projects/linux/README.md"
+  },
+  {
+    "name": "macOS Project",
+    "category": "macos",
+    "asset": "assets/project-tiles/macos-project.jpg",
+    "target": "projects/macos/README.md"
+  }
+]

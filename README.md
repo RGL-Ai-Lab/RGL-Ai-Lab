@@ -39,6 +39,14 @@ I build and test tools in my own lab before sharing them with the community.
 
 Choose a platform above to browse public repositories. Portable tools are grouped in Linux Project and linked from macOS Project. The public catalog contains only released standalone extracts; private development repositories remain private.
 
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="projects/ps3/README.md"><img src="assets/project-tiles/ps3-project.jpg" width="100%" alt="PS3 Project"></a></td>
+    <td width="33%" valign="top"><a href="projects/linux/README.md"><img src="assets/project-tiles/linux-project.jpg" width="100%" alt="Linux Project"></a></td>
+    <td width="33%" valign="top"><a href="projects/macos/README.md"><img src="assets/project-tiles/macos-project.jpg" width="100%" alt="macOS Project"></a></td>
+  </tr>
+</table>
+
 ## Areas of interest
 
 `Retro gaming` · `Hardware modifications` · `macOS / Swift` · `Linux` · `AI-assisted development` · `Local AI` · `Automation` · `Game preservation`
