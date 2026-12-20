@@ -32,7 +32,7 @@ Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną kons
 
 ## RGL Overlay for PS3 — hardware-tested beta
 
-**[RGL Overlay 0.9.5](./RGL-Overlay-PS3/README.md)** — native performance overlay, tested on two physical consoles. Compact 80% and Standard 100%, live clocks and temperatures, PAF-based FPS estimates, L3+R3. Beta preview; public PKG downloads and source pending license clearance.
+**[RGL Overlay 0.9.5](https://github.com/RGL-Ai-Lab/RGL-Overlay-PS3)** — native performance overlay, tested on two physical consoles. Compact 80% and Standard 100%, live clocks and temperatures, PAF-based FPS estimates, L3+R3. Beta preview; public PKG downloads and source pending license clearance.
 
 
 ---
