@@ -113,3 +113,8 @@ These tools use Python or modern browser technologies rather than Linux-specific
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
+
+
+### [pebble-nova-linux](https://github.com/RGL-Ai-Lab/pebble-nova-linux)
+
+Creative Pebble Nova BLE RGB control with Qt6 panel; hardware GUI validation pending.
