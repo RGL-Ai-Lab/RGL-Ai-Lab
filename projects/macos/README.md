@@ -39,8 +39,8 @@ Native Apple Silicon utilities and macOS-focused tools. / Natywne narzędzia App
       <br><strong>RGL Time Machine Network</strong> — Read-only network destination validation; physical macOS integration testing remains outstanding.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact"><img src="../../assets/project-tiles/rgl-explorer-compact.jpg" width="100%" alt="RGL Explorer Compact"></a>
-      <br><strong>RGL Explorer Compact</strong> — Compact storage tile layout patch for the native macOS MacExplorer file manager; independent build and UI qualification pending.
+      <a href="https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact"><img src="../../assets/project-tiles/rgl-explorer.jpg" width="100%" alt="RGL Explorer"></a>
+      <br><strong>RGL Explorer 0.1.0 Preview</strong> — Full Windows-inspired native macOS file manager, based on MacExplorer (MIT). Apple Silicon DMG and source; ad-hoc signed, not notarized.
     </td>
   </tr>
 </table>

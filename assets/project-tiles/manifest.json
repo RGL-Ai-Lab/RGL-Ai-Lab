@@ -132,9 +132,9 @@
     "target": "https://github.com/RGL-Ai-Lab/RGL-Time-Machine-Network"
   },
   {
-    "name": "RGL Explorer Compact",
+    "name": "RGL Explorer",
     "category": "macos",
-    "asset": "assets/project-tiles/rgl-explorer-compact.jpg",
+    "asset": "assets/project-tiles/rgl-explorer.jpg",
     "target": "https://github.com/RGL-Ai-Lab/RGL-Explorer-Compact"
   },
   {
