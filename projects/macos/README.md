@@ -48,3 +48,8 @@ Native Apple Silicon utilities and macOS-focused tools. / Natywne narzędzia App
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
+
+
+### [RGL Recovery Kit](https://github.com/RGL-Ai-Lab/RGL-Recovery-Kit)
+
+Configuration backup and staged recovery for Linux and macOS; Linux isolated round-trip tested, macOS validation pending.
