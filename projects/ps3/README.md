@@ -46,3 +46,8 @@ Projekt eksperymentalny. Zrzuty przedstawiają testy w RPCS3, nie fizyczną kons
 ---
 
 [Return to RGL home](../../README.md) · [All repositories](https://github.com/RGL-Ai-Lab?tab=repositories)
+
+
+### [RGL-HDD-Optimizer-PS3](https://github.com/RGL-Ai-Lab/RGL-HDD-Optimizer-PS3)
+
+Native HDD APM utility; source and hardware validation available, PKG upload pending.
